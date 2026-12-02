@@ -58,7 +58,9 @@ Minor release with a security-relevant behavior change: by default, symlinks tha
 
 - **Breaking:** The package is flattened to a single root package `dirly`; the former `lydir` subpackage and its leftover directory are gone. To upgrade, change imports from `gitlab.com/lyoneel/dirly/lydir` to `gitlab.com/lyoneel/dirly`.
 
-## [1.0.0] - 2026-08-13
+## 1.0.0 - 2026-08-13
+
+_No git tag exists for this release._
 
 ### Added
 
@@ -72,7 +74,9 @@ Minor release with a security-relevant behavior change: by default, symlinks tha
 - File management operations: `Chown`, `Chmod`, `Remove`, `BatchRemove`, `BatchRemoveAllFromDir`.
 - Glob search with absolute and relative result paths.
 
-## [0.0.0] - 2026-07-02
+## 0.0.0 - 2026-07-02
+
+_No git tag exists for this release._
 
 ### Added
 
